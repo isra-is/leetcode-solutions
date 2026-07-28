@@ -1,49 +1,16 @@
-# 🚀 LeetCode Solutions
+# 💻 LeetCode Solutions
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Platform-LeetCode-yellow?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Solutions-Updating-blue?style=for-the-badge" />
-</p>
+Welcome to my **LeetCode Solutions** repository!
+
+This repository contains my solutions to LeetCode coding problems as part of my journey to improve my **Data Structures & Algorithms (DSA)** skills and prepare for **technical interviews** and **campus placements**.
 
 ---
 
-## 📖 About
+## 📌 About
 
-Welcome to my **LeetCode Solutions Repository**.
+I regularly solve LeetCode problems to strengthen my problem-solving skills and gain a deeper understanding of algorithms and data structures.
 
-This repository contains my solutions to LeetCode problems as I prepare for software engineering interviews and improve my problem-solving skills.
-
-I solve problems regularly to strengthen my understanding of:
-
-- Arrays
-- Strings
-- Hash Maps
-- Linked Lists
-- Stacks
-- Queues
-- Trees
-- Graphs
-- Recursion
-- Dynamic Programming
-- Greedy Algorithms
-- Binary Search
-- Backtracking
-- Sliding Window
-- Two Pointers
-- Heap / Priority Queue
-- Bit Manipulation
-
----
-
-## 🎯 Goals
-
-- ✅ Improve Data Structures & Algorithms
-- ✅ Build strong problem-solving skills
-- ✅ Prepare for coding interviews
-- ✅ Maintain consistency
-- ✅ Learn clean and efficient coding
+Each solution is written with the goal of improving coding ability, logical thinking, and interview preparation.
 
 ---
 
@@ -54,94 +21,83 @@ LeetCode/
 │
 ├── Arrays/
 ├── Strings/
-├── LinkedList/
+├── Linked List/
 ├── Stack/
 ├── Queue/
+├── Hash Map/
 ├── Trees/
-├── Graphs/
-├── BinarySearch/
-├── DynamicProgramming/
+├── Binary Search/
+├── Recursion/
+├── Dynamic Programming/
+├── Graph/
 ├── Greedy/
-├── Backtracking/
-└── README.md
+└── More...
 ```
 
 ---
 
-## 📌 Solution Format
+## 🚀 Languages Used
 
-Each solution includes:
+- Java ☕
+- (More languages may be added in the future.)
+
+---
+
+## 📖 Solution Format
+
+Each solution generally includes:
 
 - Problem Name
-- Problem Number
-- Difficulty
+- Problem Link
 - Java Solution
 - Time Complexity
 - Space Complexity
+- Brief Explanation (when applicable)
 
-Example:
+---
 
-```
-1. Two Sum
-Difficulty: Easy
+## 🎯 Goals
 
-Language: Java
-
-Time Complexity: O(n)
-
-Space Complexity: O(n)
-```
+- Solve LeetCode problems consistently
+- Improve DSA fundamentals
+- Prepare for coding interviews
+- Learn efficient algorithms
+- Build strong problem-solving skills
 
 ---
 
 ## 📈 Progress
 
 | Difficulty | Solved |
-|------------|-------:|
-| 🟢 Easy | 0 |
-| 🟡 Medium | 0 |
-| 🔴 Hard | 0 |
-| **Total** | **0** |
-
-> This table will be updated as I solve more problems.
+|------------|--------|
+| Easy | ⭐ Updating |
+| Medium | ⭐ Updating |
+| Hard | ⭐ Updating |
+| Total | ⭐ Updating |
 
 ---
 
-## 💻 Language
+## 🌟 Why This Repository?
 
-- Java ☕
+This repository serves as:
 
----
-
-## 🌱 Current Focus
-
-- Arrays
-- Strings
-- HashMap
-- Binary Search
-- Linked List
+- My personal DSA practice journal
+- A record of consistent learning
+- A resource for interview preparation
+- A way to track my coding progress
 
 ---
 
-## ⭐ Why this Repository?
+## 🤝 Contributions
 
-This repository helps me:
-
-- Track my coding journey
-- Improve logical thinking
-- Practice interview questions
-- Stay consistent
-- Share solutions with the community
+This repository is primarily for personal learning. However, suggestions and improvements are always welcome.
 
 ---
 
-## 🤝 Connect With Me
+## ⭐ If you find this repository helpful
 
-- GitHub: https://github.com/isra-is
-- LinkedIn: https://www.linkedin.com/in/isra-zainab
+Consider giving it a ⭐ to support my learning journey.
 
 ---
-
-# ⭐ If you find this repository helpful, consider giving it a star!
 
 Happy Coding! 🚀
